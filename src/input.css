@@ -1,4 +1,4 @@
 @import "tailwindcss";
-.grid > img {
+.grid > div > img {
   @apply rounded-sm;
 }
